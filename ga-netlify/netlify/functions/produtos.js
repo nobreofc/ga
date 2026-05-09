@@ -56,7 +56,7 @@ exports.handler = async (event) => {
         hasSize: sizeArray.length > 0 || hasSize === true || hasSize === 'true',
         sizes: JSON.stringify(sizeArray),
         colors: JSON.stringify(colorArray.length ? colorArray : ['#FFFFFF']),
-        desc: p["desc"] || desc || '',
+        desc: desc || '',
         badge: badge || '',
         estoque: Number(estoque) || 0,
       };
@@ -81,7 +81,7 @@ exports.handler = async (event) => {
         hasSize: sizeArray.length > 0 || hasSize === true || hasSize === 'true',
         sizes: JSON.stringify(sizeArray),
         colors: JSON.stringify(colorArray.length ? colorArray : ['#FFFFFF']),
-        desc: p["desc"] || desc || '',
+        desc: desc || '',
         badge: badge || '',
         estoque: Number(estoque) || 0,
       };
