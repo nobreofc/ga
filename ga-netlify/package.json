@@ -1,0 +1,11 @@
+{
+  "name": "ga-netlify",
+  "version": "1.0.0",
+  "description": "GA — Geração de Adoradores (Netlify)",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}

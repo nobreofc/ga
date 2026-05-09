@@ -1,0 +1,26 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/api/inscritos"
+  to = "/.netlify/functions/inscritos"
+  status = 200
+
+[[redirects]]
+  from = "/api/pedidos"
+  to = "/.netlify/functions/pedidos"
+  status = 200
+
+[[redirects]]
+  from = "/api/produtos"
+  to = "/.netlify/functions/produtos"
+  status = 200
+
+[[redirects]]
+  from = "/health"
+  to = "/.netlify/functions/health"
+  status = 200
+
+[functions]
+  node_bundler = "esbuild"
